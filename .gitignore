@@ -1,0 +1,62 @@
+﻿# ============================================================
+# GitIgnore - PowerShell Scripts Repository
+# ============================================================
+
+# ------------------------------------------------------------
+# Standardmäßig alle Dateien ausschließen
+# ------------------------------------------------------------
+
+# Alle Dateien und Verzeichnisse zunächst ignorieren.
+*
+
+# Verzeichnisse auf allen Ebenen zulassen.
+!*/
+
+
+# ------------------------------------------------------------
+# Hauptverzeichnis
+# ------------------------------------------------------------
+
+# Erforderliche Repository-Dateien zulassen.
+!/README.md
+!/LICENSE
+!/.gitignore
+
+
+# ------------------------------------------------------------
+# Erlaubte Dateitypen in Unterordnern
+# ------------------------------------------------------------
+
+# PowerShell-Skripte zulassen.
+!/**/*.ps1
+
+# PowerShell-Module zulassen.
+!/**/*.psm1
+
+# Markdown-Dokumentationen zulassen.
+!/**/*.md
+
+# Neutrale PowerShell-Beispielkonfigurationen zulassen.
+!/**/*.sample.psd1
+
+
+# ------------------------------------------------------------
+# Sicherheitsrelevante Ausschlüsse
+# ------------------------------------------------------------
+
+# Persönliche und lokale PSD1-Konfigurationen ausschließen.
+# Beispielkonfigurationen bleiben durch die Ausnahme erlaubt.
+*.psd1
+!/**/*.sample.psd1
+
+# Protokolldateien ausschließen.
+*.log
+
+# Ergebnisberichte, CSV-Exporte und CSV-Sicherungen ausschließen.
+*.csv
+
+# Input.csv ausschließlich in Unterordnern zulassen.
+!/**/Input.csv
+
+# Temporäre Dateien ausschließen.
+*.tmp
