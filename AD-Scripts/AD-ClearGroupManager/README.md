@@ -156,3 +156,8 @@ Bei der Bereinigung entfernt das Skript den unter `„Verwaltet von“` eingetra
 Kann der eingetragene Benutzer nicht eindeutig ermittelt werden, wird die betreffende Gruppe übersprungen. Nach der Bereinigung wird geprüft, ob der Eintrag `„Verwaltet von“ (managedBy)` erfolgreich entfernt wurde. Die Berechtigungen können bei Bedarf zusätzlich in den Gruppeneigenschaften kontrolliert werden.
 Treten während der Verarbeitung Fehler auf, werden bereits durchgeführte Änderungen nicht automatisch rückgängig gemacht.
 
+## Haftungsausschluss
+
+Die Skripte werden ohne Gewährleistung bereitgestellt. Die Verwendung erfolgt auf eigene Verantwortung.
+
+Vor dem produktiven Einsatz sollten die Skripte geprüft und auf ihre Eignung für die jeweilige Active-Directory-Umgebung getestet werden.
