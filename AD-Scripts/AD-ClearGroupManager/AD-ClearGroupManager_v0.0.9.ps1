@@ -37,7 +37,7 @@
 
 .NOTES
     Autor: Daniel H.
-    GitHub:  https://github.com/blkxenon
+    GitHub: https://github.com/blkxenon
     Version: 0.0.9
 
     Voraussetzungen:
