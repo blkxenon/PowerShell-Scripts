@@ -36,18 +36,19 @@
 # Markdown-Dokumentationen zulassen.
 !/**/*.md
 
-# Neutrale PowerShell-Beispielkonfigurationen zulassen.
-!/**/*.sample.psd1
-
 
 # ------------------------------------------------------------
 # Sicherheitsrelevante Ausschlüsse
 # ------------------------------------------------------------
 
 # Persönliche und lokale PSD1-Konfigurationen ausschließen.
-# Beispielkonfigurationen bleiben durch die Ausnahme erlaubt.
 *.psd1
+
+# Neutrale Beispielkonfigurationen mit .sample.psd1 zulassen.
 !/**/*.sample.psd1
+
+# Neutrale Beispielkonfigurationen mit _sample.psd1 zulassen.
+!/**/*_sample.psd1
 
 # Protokolldateien ausschließen.
 *.log
