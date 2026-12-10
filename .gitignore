@@ -22,6 +22,8 @@
 !/LICENSE
 !/.gitignore
 
+# .gitignore-Dateien in allen Unterordnern zulassen.
+!/**/.gitignore
 
 # ------------------------------------------------------------
 # Erlaubte Dateitypen in Unterordnern
