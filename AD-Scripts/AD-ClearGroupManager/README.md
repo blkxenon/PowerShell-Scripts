@@ -12,6 +12,8 @@
 * [Einstellungen beim Aufruf überschreiben](#einstellungen-beim-aufruf-überschreiben)
 * [CSV-Status und Filterung](#csv-status-und-filterung)
 * [Ausgabe und Sicherheit](#ausgabe-und-sicherheit)
+* [Haftungsausschluss](#haftungsausschluss)
+
 
 ## Zweck
 
