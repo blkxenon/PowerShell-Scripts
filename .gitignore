@@ -27,8 +27,8 @@
 # Erlaubte Dateitypen in Unterordnern
 # ------------------------------------------------------------
 
-# PowerShell-Skripte zulassen.
-!/**/*.ps1
+# PowerShell-Skripte nur in Unterordnern zulassen.
+!/*/**/*.ps1
 
 # PowerShell-Module zulassen.
 !/**/*.psm1
