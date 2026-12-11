@@ -1,4 +1,4 @@
-﻿# Exchange Move Request Check and Cleanup
+﻿# Exchange OnPrem Move Request Check and Cleanup
 
 ![Version](https://img.shields.io/badge/Version-0.0.1-0078D4?labelColor=334155) ![PowerShell](https://img.shields.io/badge/Windows_PowerShell-5.1-0078D4?labelColor=334155) ![Autor](https://img.shields.io/badge/Autor-Daniel._H-0891B2?labelColor=334155) [![GitHub](https://img.shields.io/badge/GitHub-blkxenon-0891B2?logo=github&logoColor=white&labelColor=334155)](https://github.com/blkxenon)
 
@@ -65,7 +65,6 @@ Das Skript wird direkt über Windows PowerShell gestartet.
 5. Falls ein Move Request gefunden wird, die angezeigten Informationen prüfen und die Rückfrage zum Entfernen mit `J` bestätigen oder mit `N` ablehnen.
 
 **Hinweis:** Die Skriptdatei trägt aktuell den Namen `Mailbox_MoveRequest_Check_and_Clean_v0.0.1.ps1`. Die Versionsnummer im Dateinamen kann sich bei zukünftigen Aktualisierungen ändern. In den Beispielen wird deshalb nur der Dateiname ohne Versionsangabe verwendet. Beim Ausführen muss der Befehl an den tatsächlich vorhandenen Dateinamen inklusive Versionsnummer angepasst werden.
-
 
 ### Ablauf:
 
