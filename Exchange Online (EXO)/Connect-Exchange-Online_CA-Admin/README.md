@@ -29,7 +29,6 @@ Das Skript verwendet einen hinterlegten Benutzer für die Anmeldung bei Exchange
 - Das installierte PowerShell-Modul **ExchangeOnlineManagement**.
 - Ein Benutzerkonto in **Microsoft Entra ID (Azure AD)** mit den erforderlichen Berechtigungen für **Exchange Online und die Exchange Online PowerShell**.
 - Die Anmeldung muss gemäß den geltenden Anmelde- und Sicherheitsrichtlinien möglich sein.
-<br>
 - Die separate Anleitung zur Installation des Moduls **ExchangeOnlineManagement** befindet sich im Repository **PowerShell-Scripts** unter **Exchange Online (EXO) → 01_Voraussetzungen**.
 
 <br>
