@@ -10,6 +10,15 @@
 
 </div>
 
+## Inhaltsverzeichnis
+
+- [Über dieses Repository](#über-dieses-repository)
+- [Verwendung](#verwendung)
+- [Lizenz](#lizenz)
+- [Haftungsausschluss](#haftungsausschluss)
+
+<br>
+
 ## Über dieses Repository
 
 Hier landen nach und nach verschiedene PowerShell-Skripte, die sich aus meinem beruflichen und privaten IT-Alltag ergeben. Von kleinen Helfern über Automatisierungen bis hin zu Lösungen für unterschiedliche technische Aufgaben.
