@@ -98,4 +98,4 @@ Alternativ kann das PowerShell-Skript direkt gestartet werden:
 
 ## Haftungsausschluss
 
-Die Skripte werden ohne Gewährleistung bereitgestellt. Die Verwendung erfolgt auf eigene Verantwortung. Vor dem produktiven Einsatz sollten sie in einer geeigneten Testumgebung geprüft werden.
+Die Skripte werden ohne Gewährleistung bereitgestellt. Die Verwendung erfolgt auf eigene Verantwortung. Vor dem produktiven Einsatz wird eine Prüfung in einer geeigneten Testumgebung empfohlen.
