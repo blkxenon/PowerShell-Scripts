@@ -4,9 +4,9 @@ Mit diesem PowerShell-Skript lässt sich eine Verbindung zur **Exchange Online P
 
 Das Skript verwendet einen hinterlegten Benutzer für die Anmeldung bei Exchange Online. Nach erfolgreicher Anmeldung können die verfügbaren Exchange-Online-PowerShell-Befehle in der aktuellen Sitzung ausgeführt werden.
 
-**Version:** 0.0.2
-**Autor:** Daniel H.
-**GitHub:** [blkxenon](https://github.com/blkxenon)
+**Version:** 0.0.2  
+**Autor:** Daniel H.  
+**GitHub:** [blkxenon](https://github.com/blkxenon)  
 
 <br>
 
