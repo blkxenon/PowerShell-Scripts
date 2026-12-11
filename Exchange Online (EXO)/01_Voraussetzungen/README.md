@@ -1,16 +1,37 @@
 ﻿# Voraussetzungen: Exchange Online PowerShell
 
+![Windows PowerShell](https://img.shields.io/badge/Windows_PowerShell-5.1-0078D4?labelColor=334155) ![Modul](https://img.shields.io/badge/Modul-ExchangeOnlineManagement-0078D4?labelColor=334155) ![Autor](https://img.shields.io/badge/Autor-Daniel._H-0891B2?labelColor=334155) [![GitHub](https://img.shields.io/badge/GitHub-blkxenon-0891B2?logo=github&logoColor=white&labelColor=334155)](https://github.com/blkxenon)
+
+<br>
+
+## Inhaltsverzeichnis
+
+* [Zweck](#zweck)
+* [Online-Installation (empfohlen)](#1-online-installation-empfohlen)
+* [Manuelle Installation ohne direkten Download auf dem Zielgerät](#2-manuelle-installation-ohne-direkten-download-auf-dem-zielgerät)
+  * [Schritt 1: Modul herunterladen](#schritt-1-modul-herunterladen)
+  * [Schritt 2: NUPKG-Datei entpacken](#schritt-2-nupkg-datei-entpacken)
+  * [Schritt 3: Modulordner vorbereiten](#schritt-3-modulordner-vorbereiten)
+  * [Schritt 4: Moduldateien kopieren](#schritt-4-moduldateien-kopieren)
+  * [Schritt 5: Installation überprüfen](#schritt-5-installation-überprüfen)
+* [Zusätzliche Hinweise](#zusätzliche-hinweise)
+* [Haftungsausschluss](#haftungsausschluss)
+
+<br>
+
+## Zweck
+
 Für die Verbindung zur **Exchange Online PowerShell** muss auf dem jeweiligen Computer oder Admin-Server das PowerShell-Modul **ExchangeOnlineManagement** installiert sein.
 
 Das Modul kann entweder direkt über die PowerShell Gallery oder manuell installiert werden, wenn auf dem Zielgerät kein direkter Download möglich ist.
 
 **Offizielle Quelle:** [ExchangeOnlineManagement in der PowerShell Gallery](https://www.powershellgallery.com/packages/ExchangeOnlineManagement)
 
-> Es sollte grundsätzlich die jeweils aktuelle, für die eingesetzte PowerShell-Version geeignete stabile Modulversion verwendet werden.
+Es sollte grundsätzlich die jeweils aktuelle, für die eingesetzte PowerShell-Version geeignete stabile Modulversion verwendet werden.
 
 <br>
 
-## 1. Online-Installation (empfohlen)
+## Online-Installation (empfohlen)
 
 Wenn der Computer oder Admin-Server Zugriff auf die PowerShell Gallery hat, kann das Modul direkt installiert werden.
 
@@ -31,10 +52,9 @@ Mit `-Scope CurrentUser` wird das Modul nur für den aktuellen Benutzer installi
 
 <br>
 
-## 2. Manuelle Installation ohne direkten Download auf dem Zielgerät
+## Manuelle Installation ohne direkten Download auf dem Zielgerät
 
 Wenn die Online-Installation auf dem Zielcomputer oder Admin-Server nicht möglich ist, kann das Modul auf einem anderen Computer heruntergeladen und anschließend übertragen werden.
-
 
 ### Schritt 1: Modul herunterladen
 
@@ -60,7 +80,7 @@ C:\Users\USERNAME\Documents\WindowsPowerShell\Modules
 
 `USERNAME` steht für den Windows-Benutzernamen. Falls die Ordner `WindowsPowerShell` und `Modules` noch nicht existieren, müssen sie angelegt werden.
 
-> **Hinweis:** Wenn der Documents-Ordner umgeleitet wird, beispielsweise über OneDrive, kann der tatsächliche Modulpfad abweichen. Entscheidend ist, dass der verwendete Pfad in `$env:PSModulePath` enthalten ist.
+**Hinweis:** Wenn der Documents-Ordner umgeleitet wird, beispielsweise über OneDrive, kann der tatsächliche Modulpfad abweichen. Entscheidend ist, dass der verwendete Pfad in `$env:PSModulePath` enthalten ist.
 
 ### Schritt 4: Moduldateien kopieren
 
@@ -100,7 +120,6 @@ Import-Module ExchangeOnlineManagement
 Wenn beide Befehle ohne Fehler ausgeführt werden, ist das Modul grundsätzlich verfügbar.
 
 <br>
-<br>
 
 ## Zusätzliche Hinweise
 
@@ -108,7 +127,6 @@ Wenn beide Befehle ohne Fehler ausgeführt werden, ist das Modul grundsätzlich 
 - Die manuelle Installation ist nicht vollständig gleichwertig mit `Install-Module`, da einige Installationsschritte nicht automatisch durchgeführt werden.
 - Diese Anleitung verwendet den benutzerspezifischen Modulpfad von **Windows PowerShell 5.1**. Für **PowerShell 7** ist der übliche Benutzerpfad `Documents\PowerShell\Modules`.
 - Für die tatsächliche Verbindung zu Exchange Online wird zusätzlich ein entsprechend berechtigtes Benutzerkonto mit entsprechenden Rechten benötigt.
-
 
 ## Haftungsausschluss
 
