@@ -9,7 +9,6 @@ Das Modul kann entweder direkt über die PowerShell Gallery oder manuell install
 > Es sollte grundsätzlich die jeweils aktuelle, für die eingesetzte PowerShell-Version geeignete stabile Modulversion verwendet werden.
 
 <br>
-<br>
 
 ## 1. Online-Installation (empfohlen)
 
