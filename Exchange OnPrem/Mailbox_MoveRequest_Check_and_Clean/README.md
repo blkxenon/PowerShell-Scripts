@@ -66,7 +66,8 @@ Das Skript wird direkt über Windows PowerShell gestartet.
 
 **Hinweis:** Die Skriptdatei trägt aktuell den Namen `Mailbox_MoveRequest_Check_and_Clean_v0.0.1.ps1`. Die Versionsnummer im Dateinamen kann sich bei zukünftigen Aktualisierungen ändern. In den Beispielen wird deshalb nur der Dateiname ohne Versionsangabe verwendet. Beim Ausführen muss der Befehl an den tatsächlich vorhandenen Dateinamen inklusive Versionsnummer angepasst werden.
 
-### Ablauf
+
+### Ablauf:
 
 1. Das Skript stellt eine Remote-PowerShell-Verbindung zum konfigurierten Exchange-Server her.
 2. Es fragt mit `Get-MoveRequest` den Move Request für die angegebene Mailbox ab.
