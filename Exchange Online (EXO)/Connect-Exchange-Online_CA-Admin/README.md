@@ -8,6 +8,8 @@ Das Skript verwendet einen hinterlegten Benutzer für die Anmeldung bei Exchange
 **Autor:** Daniel H.
 **GitHub:** [blkxenon](https://github.com/blkxenon)
 
+<br>
+
 ## Voraussetzungen
 
 - PowerShell auf dem Computer oder Admin-Server, von dem die Verbindung hergestellt werden soll.
@@ -15,7 +17,9 @@ Das Skript verwendet einen hinterlegten Benutzer für die Anmeldung bei Exchange
 - Ein Benutzerkonto in **Microsoft Entra ID (Azure AD)** mit den erforderlichen Berechtigungen für **Exchange Online und die Exchange Online PowerShell**.
 - Die Anmeldung muss gemäß den geltenden Anmelde- und Sicherheitsrichtlinien möglich sein.
 
-Die separate Anleitung zur Installation des Moduls **ExchangeOnlineManagement** befindet sich im Repository **PowerShell-Scripts** unter **Exchange Online (EXO) → [Voraussetzungen](../01_Voraussetzungen/)**.
+Die separate Anleitung zur Installation des Moduls **ExchangeOnlineManagement** befindet sich im Repository **PowerShell-Scripts** unter **Exchange Online (EXO) → [01_Voraussetzungen](../01_Voraussetzungen/)**.
+
+<br>
 
 ## Konfiguration
 
@@ -26,7 +30,7 @@ Vor dem ersten Start muss im Skript der Benutzername des berechtigten Kontos ein
 $CAUser = "CA-UsernameXXXXXXX@domain.xx"
 ```
 
-Den Platzhalter durch den tatsächlichen **User Principal Name (UPN)** des vorgesehenen Kontos ersetzen, beispielsweise `benutzer@beispiel.at`.
+Den Platzhalter durch den tatsächlichen **User Principal Name (UPN)** des vorgesehenen Kontos ersetzen, beispielsweise `ca.benutzer@beispiel.at`.
 
 Das Skript verwendet außerdem folgenden lokalen Arbeitsordner:
 
@@ -37,10 +41,11 @@ $OutputPath = "C:\Temp"
 
 Der Ordner wird bei Bedarf erstellt. Anschließend wechselt das Skript in dieses Verzeichnis. Es werden dabei keine Berichte oder Exportdateien erzeugt.
 
+<br>
+
 ## Ausführung
 
 Für den Start stehen zwei Möglichkeiten zur Verfügung:
-
 
 ### Start über die CMD-Datei:
 
@@ -54,6 +59,7 @@ Die CMD-Datei übernimmt keine zusätzliche Exchange-Online-Konfiguration und er
 
 **Optionales Icon:** Das enthaltene Icon ist optional & dient nur der optischen Gestaltung einer Verknüpfung zur CMD-Datei. Für die Ausführung ist es nicht erforderlich.
 
+<br>
 
 ### Manueller Start über PowerShell:
 
@@ -66,10 +72,11 @@ Alternativ kann das PowerShell-Skript direkt gestartet werden:
    ```powershell
    .\Connect-ExchangeOnline-CA.ps1
    ```
-4. Den Anmeldevorgang abschließen und anschließend die Exchange-Online-Befehle in derselben PowerShell-Sitzung ausführen.
+4. Den Anmeldevorgang abschließen und anschließend die Exchange-Online-Befehle in dieser PowerShell-Sitzung ausführen.
 
 > **Hinweis:** Der Dateiname im Beispiel muss gegebenenfalls an den tatsächlichen Namen der Skriptdatei angepasst werden.
 
+<br>
 
 ## Hinweise
 
