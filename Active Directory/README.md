@@ -10,6 +10,15 @@
 
 </div>
 
+## Inhaltsverzeichnis
+
+- [Über diesen Ordner](#über-diesen-ordner)
+- [Verwendung](#verwendung)
+- [Lizenz](#lizenz)
+- [Haftungsausschluss](#haftungsausschluss)
+
+<br>
+
 ## Über diesen Ordner
 
 Hier landen nach und nach verschiedene PowerShell-Skripte rund um Microsoft Active Directory. Von kleinen Helfern für administrative Aufgaben über Automatisierungen bis hin zu Lösungen für unterschiedliche Anforderungen in der AD-Verwaltung.
