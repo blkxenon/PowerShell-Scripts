@@ -1,0 +1,19 @@
+﻿# ------------------------------------------------------------
+# Alte Versionen
+# ------------------------------------------------------------
+
+
+# Verzeichnisse mit dem Namen "Alte Versionen" auf allen Ebenen ausschließen.
+**/Alte Versionen/
+
+
+# ------------------------------------------------------------
+# Erlaubte Dateitypen
+# ------------------------------------------------------------
+
+
+# CMD-Dateien auf allen Ebenen zulassen.
+!**/*.cmd
+
+# ICO-Dateien auf allen Ebenen zulassen.
+!**/*.ico
