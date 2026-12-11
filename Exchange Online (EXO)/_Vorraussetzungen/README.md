@@ -8,6 +8,9 @@ Das Modul kann entweder direkt über die PowerShell Gallery oder manuell install
 
 > Es sollte grundsätzlich die jeweils aktuelle, für die eingesetzte PowerShell-Version geeignete stabile Modulversion verwendet werden.
 
+<br>
+<br>
+
 ## 1. Online-Installation (empfohlen)
 
 Wenn der Computer oder Admin-Server Zugriff auf die PowerShell Gallery hat, kann das Modul direkt installiert werden.
@@ -27,10 +30,12 @@ Wenn der Computer oder Admin-Server Zugriff auf die PowerShell Gallery hat, kann
 
 Mit `-Scope CurrentUser` wird das Modul nur für den aktuellen Benutzer installiert. Für diese Variante sind normalerweise keine Administratorrechte erforderlich.
 
+<br>
 
 ## 2. Manuelle Installation ohne direkten Download auf dem Zielgerät
 
 Wenn die Online-Installation auf dem Zielcomputer oder Admin-Server nicht möglich ist, kann das Modul auf einem anderen Computer heruntergeladen und anschließend übertragen werden.
+
 
 ### Schritt 1: Modul herunterladen
 
@@ -94,6 +99,9 @@ Import-Module ExchangeOnlineManagement
 ```
 
 Wenn beide Befehle ohne Fehler ausgeführt werden, ist das Modul grundsätzlich verfügbar.
+
+<br>
+<br>
 
 ## Zusätzliche Hinweise
 
