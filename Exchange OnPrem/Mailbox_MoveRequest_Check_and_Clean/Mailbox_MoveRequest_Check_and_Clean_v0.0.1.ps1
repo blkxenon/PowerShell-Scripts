@@ -17,7 +17,7 @@
         Prüft, ob für die angegebene Mailbox eine Move Request vorhanden ist.
 
     Remove-MoveRequestInfo
-        Entfernt eine vorhandene Move Request nach Benutzerbestätigung.
+        Entfernt eine vorhandenen Move Request nach Benutzerbestätigung.
 
 .NOTES
     Autor   : Daniel H.
